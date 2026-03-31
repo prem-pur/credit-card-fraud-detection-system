@@ -1,0 +1,24 @@
+﻿git : remote: error: Trace: ecda9431df2372f9f5b2dac669d
+23233041cbe4de15861a21ed1c8b818d154e6        
+At line:1 char:1
++ git push origin main > push_error.txt 2>&1 ; cat 
+push_error.txt
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (remote: e 
+   rror: ...8d154e6        :String) [], RemoteExcepti  
+  on
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+remote: error: See https://gh.io/lfs for more 
+information.        
+remote: error: File creditcard.csv is 143.84 MB; this 
+exceeds GitHub's file size limit of 100.00 MB        
+remote: error: GH001: Large files detected. You may 
+want to try Git Large File Storage - 
+https://git-lfs.github.com.        
+To https://github.com/prem-pur/credit-card-fraud-detect
+ion-system.git
+ ! [remote rejected] main -> main (pre-receive hook 
+declined)
+error: failed to push some refs to 'https://github.com/
+prem-pur/credit-card-fraud-detection-system.git'
